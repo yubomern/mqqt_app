@@ -1,0 +1,3 @@
+C:/Users/g702306/Desktop/ubi_soft_app/tcp_server/TcpServerApp/out/build/x64-debug/CMakeFiles/TcpServerApp.dir
+C:/Users/g702306/Desktop/ubi_soft_app/tcp_server/TcpServerApp/out/build/x64-debug/CMakeFiles/edit_cache.dir
+C:/Users/g702306/Desktop/ubi_soft_app/tcp_server/TcpServerApp/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
